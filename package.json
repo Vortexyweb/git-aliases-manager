@@ -1,0 +1,21 @@
+{
+  "name": "git-aliases-manager",
+  "version": "1.0.0",
+  "description": "CLI tool to manage, sync, and share git aliases across machines",
+  "main": "index.js",
+  "bin": {
+    "git-alias": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["git", "aliases", "cli", "sync"],
+  "author": "Nyox",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "conf": "^10.2.0"
+  }
+}
