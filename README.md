@@ -1,96 +1,89 @@
-# 🔧 Git Aliases Manager
+# 🎯 Git Aliases Manager | Gerenciador de Aliases do Git
 
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green?logo=node.js)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-> 🚀 A powerful CLI tool to manage, sync, and share your git aliases across multiple machines.
+## 🚀 O que é o Git Aliases Manager?
+Ferramenta CLI poderosa para gerenciar, sincronizar e compartilhar seus aliases do Git entre múltiplos computadores. Nunca mais perda seus aliases cuidadosamente criados ao trocar de máquina!
 
-## 📋 Description
+## ⚡ Funcionalidades Principais
+- **Listar** — Visualize todos os seus aliases de Git atuais em um formato limpo
+- **Adicionar** — Crie novos aliases com um comando simples
+- **Remover** — Delete aliases que você não utiliza mais
+- **Exportar** — Salve todos os aliases em um arquivo JSON portátil
+- **Importar** — Carregue aliases a partir de um arquivo JSON
+- **Sincronizar** — Mescle aliases entre máquinas de forma effortless
+- **Buscar** — Encontre aliases por nome ou padrão de comando
+- **Informações** — Visualize os detalhes da configuração
 
-Git Aliases Manager lets you take control of your git workflow by providing a seamless way to manage all your git aliases from the command line. Never lose your carefully crafted aliases when switching machines again!
+## 🛠️ Tecnologias Utilizadas
+- **Node.js** — Ambiente de execução
+- [Commander.js](https://github.com/tj/commander.js) — Framework de CLI
+- [Chalk](https://github.com/chalk/chalk) — Estilização de strings no terminal
+- [Conf](https://github.com/sindresorhus/conf) — Armazenamento de configurações
 
-## ✨ Features
-
-- 📦 **List** - View all your current git aliases in a clean format
-- ➕ **Add** - Create new aliases with a simple command
-- ❌ **Remove** - Delete aliases you no longer need
-- 💾 **Export** - Save all aliases to a portable JSON file
-- 📥 **Import** - Load aliases from a JSON file
-- 🔄 **Sync** - Merge aliases between machines effortlessly
-- 🔍 **Search** - Find aliases by name or command pattern
-- ℹ️ **Info** - View configuration details
-
-## 🛠️ Technologies
-
-- Node.js
-- [Commander.js](https://github.com/tj/commander.js) - CLI framework
-- [Chalk](https://github.com/chalk/chalk) - Terminal string styling
-- [Conf](https://github.com/sindresorhus/conf) - Config store
-
-## 📥 Installation
+## 📦 Como Usar
 
 ```bash
-# Clone the repository
-git clone https://github.com/yourusername/git-aliases-manager.git
-
-# Navigate to the project
-cd git-aliases-manager
-
-# Install dependencies
-npm install
-
-# Link globally (optional)
-npm link
-```
-
-## 🚀 Usage
-
-```bash
-# List all aliases
+# Listar todos os aliases
 git-alias list
 
-# Add a new alias
+# Adicionar um novo alias
 git-alias add co "checkout"
 git-alias add lg "log --oneline --graph --decorate"
 
-# Remove an alias
+# Remover um alias
 git-alias rm co
 
-# Export aliases to file
+# Exportar aliases para arquivo
 git-alias export
 
-# Import aliases from file
+# Importar aliases de arquivo
 git-alias import
 
-# Sync with remote file
+# Sincronizar com arquivo remoto
 git-alias sync
 
-# Search aliases
+# Buscar aliases
 git-alias search checkout
 
-# Show info
+# Exibir informações
 git-alias info
 ```
 
-## 📁 Project Structure
+## 🔧 Como Instalar e Rodar Localmente
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/yourusername/git-aliases-manager.git
+```
+
+2. Navegue até o projeto e instale as dependências:
+```bash
+cd git-aliases-manager
+npm install
+```
+
+3. (Opcional) Instale globalmente:
+```bash
+npm link
+```
+
+## 📁 Estrutura do Projeto
 
 ```
 git-aliases-manager/
-├── index.js        # Main CLI logic
-├── package.json    # Dependencies
-├── LICENSE         # MIT License
-└── README.md       # This file
+├── index.js        # Lógica principal do CLI
+├── package.json    # Dependências
+├── LICENSE         # Licença MIT
+└── README.md       # Este arquivo
 ```
 
-## 📄 License
+## 👤 Autor
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[Nyox](https://github.com/yourusername) — Desenvolvedor apaixonado por ferramentas de produtividade para desenvolvedores.
 
-## 🤝 Contributing
+## 📄 Licença
 
-Contributions are welcome! Feel free to open an issue or submit a pull request.
-
----
-
-Made with ❤️ by [Nyox](https://github.com/yourusername)
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
